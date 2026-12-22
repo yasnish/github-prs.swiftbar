@@ -26,3 +26,11 @@ SECURITY_ICON="🚨"
 
 # Draft PR のアイコン（各セクションの最下位に表示されます）
 DRAFT_ICON="📝"
+
+# 自分が作成したPRのレビュー状態に含めないレビュアー（bot）
+# 省略した場合は下記の3つです
+IGNORE_REVIEWERS=(
+  "github-actions"
+  "devin-ai-integration"
+  "vercel"
+)
